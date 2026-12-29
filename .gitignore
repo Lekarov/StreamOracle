@@ -1,0 +1,74 @@
+# Secrets
+.env
+
+# Réglages utilisateur (générés automatiquement)
+settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Audio temporaire
+*.mp3
+*.wav
+
+# Modèles téléchargés
+models/
+
+# Environnements virtuels
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups
+*.bak
+
+# Notes internes dev
+CLAUDE.md
+
+# Scripts utilitaires locaux uniquement
+install.bat
+activer_micro.bat
+lancer.bat
+gui.py
+main.py
+agent/
+
+# Private machine data must stay local
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.dmp
+*.local.*
+*credentials*.json
+*token*.json
+owner.json
+appdata_org.local.txt
+catalogue_base_url.local.txt
+
+# Reproducible generated files stay local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*client_secret*.json
+cookies*.json
+*.session
